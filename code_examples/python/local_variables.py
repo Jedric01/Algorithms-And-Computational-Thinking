@@ -11,5 +11,8 @@ def foo():
     bar()
 
 if __name__ == '__main__':
-    foo()
-    print("local_variables is being executed!")
+    # foo()
+    # print("local_variables is being executed!")
+
+    if 0:
+        print("hello")
