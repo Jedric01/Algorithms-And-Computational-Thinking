@@ -1,6 +1,6 @@
 package oop;
 
-public class Animal {
+public class Animal extends Object {
 
     public String name;
     public int age;
@@ -14,7 +14,16 @@ public class Animal {
 //    }
 
     public Animal(){
-        System.out.println("animal constructor");
+
+    }
+
+    @Override
+    public boolean equals(Object otherObject) {
+        if(otherObject instanceof  Animal){
+            Animal otherAnimal = (Animal) otherObject;
+            return this.name == otherAnimal.name && this.age == otherAnimal.age && this.height == otherAnimal.height;
+        }
+        return super.equals(otherObject);
     }
 
     public void eat(){

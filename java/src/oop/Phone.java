@@ -1,7 +1,9 @@
 package oop;
 
-public class Phone {
+public interface Phone {
 
-    public String brand;
-    public String camera;
+    void call(String number);
+    void text();
+    void browseInternet();
+    void takePhotos();
 }
