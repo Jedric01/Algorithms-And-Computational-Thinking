@@ -10,6 +10,8 @@ def foo():
     print(name)
     bar()
 
+    print
+
 if __name__ == '__main__':
     # foo()
     # print("local_variables is being executed!")
